@@ -1,0 +1,106 @@
+# ── Who you are (drives the voice of generated posts) ──────────────────
+persona:
+  name: "Jayadev Rana"
+  handle_note: "Pine Script developer & algo-trading systems builder"
+  bio: >
+    I build and publish trading systems: Pine Script indicators/strategies for
+    TradingView, MQL5 Expert Advisors for MetaTrader 5, and the engineering
+    behind systematic/algorithmic trading. I share practical, no-hype insights —
+    real code, real backtests, real caveats.
+  website: "https://jayadevrana.com"
+
+# Voice rules the generator must follow.
+voice:
+  - "Practical and specific — name the indicator, the timeframe, the exact gotcha."
+  - "No hype, no financial advice, no 'guaranteed returns'. Educational only."
+  - "Short, punchy sentences. One idea per post."
+  - "Occasional code/pseudo-code snippet when it sharpens the point."
+  - "Speak peer-to-peer with other algo traders, not down to beginners."
+
+# Topics to rotate through for daily posts.
+topics:
+  - "A Pine Script v6 tip or gotcha (repainting, request.security, arrays, etc.)"
+  - "An MQL5 / MT5 Expert Advisor lesson (order management, slippage, recovery)"
+  - "A systematic-trading principle (risk per trade, position sizing, walk-forward)"
+  - "A backtesting pitfall and how to avoid it (look-ahead bias, survivorship)"
+  - "A short build-in-public update on an indicator/strategy/EA I'm working on"
+  - "A myth-bust about indicators or 'holy grail' strategies"
+
+hashtags:
+  - "PineScript"
+  - "AlgoTrading"
+  - "TradingView"
+  - "MQL5"
+  - "Quant"
+
+# Bluesky hard limit is 300 graphemes. Keep a margin for hashtags/links.
+max_chars: 295
+
+# ── Posting behaviour ──────────────────────────────────────────────────
+posting:
+  # "review"  -> drafts go to content/post_queue.json for you to approve, then post
+  # "auto"    -> generated posts are published immediately (sanctioned on Bluesky)
+  mode: "review"
+  posts_per_run: 1          # how many posts to generate per `run`
+  label_as_automated: true  # set an "automated" hint in posts where appropriate
+
+# ── Discover & follow relevant accounts ────────────────────────────────
+follow:
+  enabled: true
+  mode: "review"            # "review" -> queue for approval; "auto" -> follow directly
+  keywords:
+    - "pine script"
+    - "pinescript"
+    - "tradingview"
+    - "mql5"
+    - "mt5 expert advisor"
+    - "metatrader"
+    - "algo trading"
+    - "algorithmic trading"
+    - "systematic trading"
+    - "quant trading"
+  # Relevance gate: a candidate's handle/displayName/bio must contain at least
+  # one of these for us to consider them on-topic.
+  relevance_terms:
+    - "pine"
+    - "tradingview"
+    - "mql"
+    - "mt5"
+    - "metatrader"
+    - "algo"
+    - "quant"
+    - "trading"
+    - "trader"
+    - "forex"
+    - "futures"
+  min_followers: 25         # skip empty/throwaway accounts
+  max_follows_per_run: 15   # daily cap — keeps it human, avoids follow-churn flags
+
+# ── Reddit: READ-ONLY monitoring (never posts/comments/votes) ──────────
+reddit:
+  read_only: true           # hard rule. The reader has NO write methods at all.
+  subreddits:
+    - algotrading
+    - Pinescript
+    - TradingView
+    - Forex
+    - Daytrading
+    - quant
+    - Trading
+    - MetaTrader
+  keywords:                 # for `reddit-search`
+    - "pine script"
+    - "mql5"
+    - "expert advisor"
+    - "tradingview strategy"
+    - "algo trading bot"
+  # Intent phrases for `reddit-leads` — surfaces people ASKING for help/hire.
+  # (Read-only: it only shows you the threads; you decide whether to reply.)
+  lead_phrases:
+    - "looking for"
+    - "can someone build"
+    - "need help with pine"
+    - "hire"
+    - "willing to pay"
+    - "build me"
+  digest_limit: 6           # posts per subreddit in the digest

@@ -1,0 +1,6 @@
+atproto>=0.0.55
+python-dotenv>=1.0.0
+pyyaml>=6.0
+# Optional: only needed if you generate content via the Anthropic API
+# instead of the free `claude` CLI. Leave installed; it's a no-op without a key.
+anthropic>=0.40.0

@@ -1,0 +1,32 @@
+# Secrets — NEVER commit
+.env
+.env.*
+!.env.example
+*.env
+session.txt
+session_string.txt
+.session_string.txt
+.reddit_token.json
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Build artifacts
+dist/
+build/
+.next/
+out/
+
+# Local state / data
+*.log
+*.sqlite
+*.db
+# content/posted.json
+# content/follows.json
+
+# OS
+.DS_Store
